@@ -1,0 +1,8 @@
+name: dil
+on: workflow_dispatch
+jobs:
+  job-6:
+   runs-on: ubuntu-latest
+   steps:
+     - name: ste-tep
+       run: echo "job-6 is completed"
