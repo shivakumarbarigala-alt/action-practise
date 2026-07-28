@@ -1,0 +1,8 @@
+name: danger-zone
+on: workflow_dispatch
+jobs:
+  job-1:
+   runs-on: ubuntu-latest
+   steps:
+     - name: rod
+       run: echo "job-1 is completed"
